@@ -9,5 +9,6 @@ When Job_DB_UpdateStat and Job_FlameTest are running, we cannot have App_Deploym
 When we want run App_Deployment or DB_Deployment, we cannot have DB_UpdateStat or FlameTest to be executed.
 
 Now, this is how we do this dependence
-We have MaintenanceDB and MaintenanceDeployment jobs, which is just a simple job with following config:
-1. 
+We have MaintenanceDB and MaintenanceDeployment jobs, which is just a simple pipeline job with following config:
+1. !https://github.com/varnar/jenkins/blob/main/2021-02-06%2015_56_20-Maintenance-pipeline%20Config%20%5BJenkins%5D%20%E2%80%94%20Mozilla%20Firefox.png!
+2. !https://github.com/varnar/jenkins/blob/main/2021-02-06%2015_57_39-Maintenance-pipeline%20Config%20%5BJenkins%5D%20%E2%80%94%20Mozilla%20Firefox.png!
