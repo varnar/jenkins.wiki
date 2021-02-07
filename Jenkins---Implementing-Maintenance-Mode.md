@@ -25,3 +25,4 @@ Until you dont run your test job and make sure that Jenkins is working with your
 
 Example:
 ![](https://github.com/varnar/jenkins/blob/main/2021-02-07%2007_56_46-.png)
+![](https://github.com/varnar/jenkins/blob/main/2021-02-07%2007_58_56-Dashboard%20%5BJenkins%5D%20%E2%80%94%20Mozilla%20Firefox.png)
