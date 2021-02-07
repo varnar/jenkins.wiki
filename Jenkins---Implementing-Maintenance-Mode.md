@@ -22,3 +22,6 @@ So, now when last build result of **Job_MaintenanceDB** or **Job_MaintenanceDepl
 
 This can be also implemented for Jenkins update/upgrade, when you dont want any job running, even you release from shutdown mode.
 Until you dont run your test job and make sure that Jenkins is working with your test job requirements
+
+Example:
+![](https://github.com/varnar/jenkins/blob/main/2021-02-07%2007_56_46-.png)
